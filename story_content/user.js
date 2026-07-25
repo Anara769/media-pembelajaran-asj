@@ -24,11 +24,11 @@ var data = {
 
 nama: player.GetVar("NamaPeserta"),
 
-quiz_dhcp: player.GetVar("Quiz_DHCP_Score"),
+nilai_dhcp: player.GetVar("Quiz_DHCP_Score"),
 
-quiz_remote: player.GetVar("Quiz_Remote_Score"),
+nilai_remote: player.GetVar("Quiz_Remote_Score"),
 
-evaluasi: player.GetVar("Evaluasi_Score")
+nilai_evaluasi: player.GetVar("Evaluasi_Score")
 
 };
 
